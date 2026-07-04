@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image2.png" x="965" y="30" width="181" height="50" preserveAspectRatio="xMidYMid meet"/>
+  <text x="60" y="72" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="32" font-weight="bold" fill="#1E293B">技术难点与解决方案</text>
+  <text x="400" y="73" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#64748B" letter-spacing="3">CHALLENGES &amp; SOLUTIONS</text>
+
+  <!-- 4 challenge cards -->
+  <!-- 1: LLM Output -->
+  <g>
+    <rect x="60" y="105" width="275" height="260" rx="6" fill="#FFF7ED" stroke="#FDE68A" stroke-width="1"/>
+    <rect x="60" y="105" width="275" height="36" rx="6" fill="#F59E0B"/>
+    <rect x="60" y="129" width="275" height="12" fill="#F59E0B"/>
+    <text x="197" y="130" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">难点1：LLM 输出不稳定</text>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#475569">
+      <text x="80" y="170">问题：JSON/字段可能漂移</text>
+      <text x="80" y="192">解析失败导致链路中断</text>
+      <line x1="80" y1="207" x2="305" y2="207" stroke="#FDE68A" stroke-width="1"/>
+      <text x="80" y="228" font-weight="600" fill="#D97706">解决：</text>
+      <text x="80" y="250">· 格式约束 + temp=0.1</text>
+      <text x="80" y="272">· JSON提取容错 + 重试</text>
+      <text x="80" y="294">· 正则 fallback 永不中断</text>
+      <text x="80" y="316" font-weight="600" fill="#D97706">NL解析率 74% → 92.9%</text>
+    </g>
+  </g>
+
+  <!-- 2: Matching -->
+  <g>
+    <rect x="355" y="105" width="275" height="260" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="355" y="105" width="275" height="36" rx="6" fill="#2563EB"/>
+    <rect x="355" y="129" width="275" height="12" fill="#2563EB"/>
+    <text x="492" y="130" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">难点2：报价匹配组合复杂</text>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#475569">
+      <text x="375" y="170">问题：重量区间×港口×时效</text>
+      <text x="375" y="192">多条件组合容易漏选/误选</text>
+      <line x1="375" y1="207" x2="600" y2="207" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="375" y="228" font-weight="600" fill="#2563EB">解决：</text>
+      <text x="375" y="250">· Pandas向量化四条件筛选</text>
+      <text x="375" y="272">· 最大承重兜底</text>
+      <text x="375" y="294">· 候选排序+三方校验</text>
+      <text x="375" y="316" font-weight="600" fill="#2563EB">100kg→返回6个候选方案</text>
+    </g>
+  </g>
+
+  <!-- 3: No Direct Route -->
+  <g>
+    <rect x="650" y="105" width="275" height="260" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="650" y="105" width="275" height="36" rx="6" fill="#2563EB"/>
+    <rect x="650" y="129" width="275" height="12" fill="#2563EB"/>
+    <text x="787" y="130" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">难点3：无直达路线</text>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#475569">
+      <text x="670" y="170">问题：直达为空时结果中断</text>
+      <text x="670" y="192">体验差，缺少备选方案</text>
+      <line x1="670" y1="207" x2="895" y2="207" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="670" y="228" font-weight="600" fill="#2563EB">解决：</text>
+      <text x="670" y="250">· GraphRouter BFS 搜索</text>
+      <text x="670" y="272">· 多跳转运路径自动发现</text>
+      <text x="670" y="294">· fallback 次优推荐+说明</text>
+      <text x="670" y="316" font-weight="600" fill="#2563EB">返回转运方案而非空结果</text>
+    </g>
+  </g>
+
+  <!-- 4: Demo Reliability -->
+  <g>
+    <rect x="945" y="105" width="275" height="260" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="945" y="105" width="275" height="36" rx="6" fill="#2563EB"/>
+    <rect x="945" y="129" width="275" height="12" fill="#2563EB"/>
+    <text x="1082" y="130" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">难点4：工程演示可靠性</text>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#475569">
+      <text x="965" y="170">问题：环境差异影响演示</text>
+      <text x="965" y="192">难以保证开箱即用</text>
+      <line x1="965" y1="207" x2="1190" y2="207" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="965" y="228" font-weight="600" fill="#2563EB">解决：</text>
+      <text x="965" y="250">· setup/start/run 一键启动</text>
+      <text x="965" y="272">· 静态前端 + SQLite 兜底</text>
+      <text x="965" y="294">· 双数据源（CSV降级）</text>
+      <text x="965" y="316" font-weight="600" fill="#2563EB">开箱即用，可在教室运行</text>
+    </g>
+  </g>
+
+  <!-- Bottom: Code evidence links -->
+  <rect x="60" y="390" width="1160" height="65" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="80" y="418" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="bold" fill="#1E293B">对应代码模块</text>
+  <text x="80" y="442" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#64748B">LLMService / ToolManager → FreightService.match_plans() → GraphRouter.find_routes() → run.py / start.bat · 分别支撑解析、计费、转运搜索和演示启动</text>
+
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image3.png" x="0" y="654" width="1280" height="66" preserveAspectRatio="none"/>
+  <text x="1230" y="694" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#64748B">15 / 19</text>
+</svg>

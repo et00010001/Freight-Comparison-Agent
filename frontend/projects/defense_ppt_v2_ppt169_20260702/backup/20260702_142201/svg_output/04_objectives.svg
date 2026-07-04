@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image2.png" x="965" y="30" width="181" height="50" preserveAspectRatio="xMidYMid meet"/>
+  <text x="60" y="72" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="32" font-weight="bold" fill="#1E293B">实训目标</text>
+  <text x="220" y="73" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#64748B" letter-spacing="3">TRAINING OBJECTIVES</text>
+
+  <!-- 3-column cards -->
+  <g>
+    <rect x="60" y="105" width="370" height="495" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="60" y="105" width="370" height="48" rx="8" fill="#2563EB"/>
+    <rect x="60" y="141" width="370" height="12" fill="#2563EB"/>
+    <text x="245" y="136" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF">知识目标</text>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="14" fill="#475569">
+      <text x="85" y="185">· 掌握 FastAPI + Vue 全栈架构设计</text>
+      <text x="85" y="212">· 理解 LLM Agent 工具调用机制与</text>
+      <text x="92" y="236">多轮槽位补全原理</text>
+      <text x="85" y="263">· 熟悉物流行业计费规则：</text>
+      <text x="92" y="287">Cost = max(Min_Cost, Rate × Weight)</text>
+      <text x="85" y="314">· 掌握费率表数据结构与 Pandas</text>
+      <text x="92" y="338">向量化查询筛选方法</text>
+    </g>
+    <line x1="85" y1="360" x2="405" y2="360" stroke="#E2E8F0" stroke-width="1"/>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#94A3B8">
+      <text x="85" y="388">关联课程：</text>
+      <text x="85" y="410">软件工程 / AI 导论 / 数据库 / 软件测试</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="455" y="105" width="370" height="495" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="455" y="105" width="370" height="48" rx="8" fill="#2563EB"/>
+    <rect x="455" y="141" width="370" height="12" fill="#2563EB"/>
+    <text x="640" y="136" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF">技能目标</text>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="14" fill="#475569">
+      <text x="480" y="185">· 独立完成需求分析→架构设计→</text>
+      <text x="487" y="210">编码→测试→交付全流程开发</text>
+      <text x="480" y="240">· 掌握 AI 赋能软件系统工程化方法：</text>
+      <text x="487" y="264">提示词设计、CoT、规则引擎兜底</text>
+      <text x="480" y="294">· 具备分层测试与 BadCase 驱动的</text>
+      <text x="487" y="318">迭代优化能力</text>
+      <text x="480" y="348">· 学会 BFS 图搜索在物流转运</text>
+      <text x="487" y="372">场景中的工程应用</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="850" y="105" width="370" height="495" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="850" y="105" width="370" height="48" rx="8" fill="#2563EB"/>
+    <rect x="850" y="141" width="370" height="12" fill="#2563EB"/>
+    <text x="1035" y="136" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF">工程目标</text>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="14" fill="#475569">
+      <text x="875" y="185">· 交付一键启动、开箱即用的系统：</text>
+      <text x="882" y="210">setup.bat → run.py → 浏览器打开</text>
+      <text x="875" y="240">· 产出规范软件文档体系：</text>
+      <text x="882" y="264">需求说明书、基线评测报告、</text>
+      <text x="882" y="288">优化对比报告、测试报告、优化报告</text>
+      <text x="875" y="318">· 前后端分离 + 双数据源设计</text>
+      <text x="882" y="342">(SQLite + CSV)，适应不同环境</text>
+      <text x="875" y="372">· 最终交付物覆盖代码、数据、</text>
+      <text x="882" y="396">文档、演示视频、答辩 PPT</text>
+    </g>
+  </g>
+
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image3.png" x="0" y="654" width="1280" height="66" preserveAspectRatio="none"/>
+  <text x="1230" y="694" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#64748B">04 / 19</text>
+</svg>

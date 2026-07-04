@@ -1,0 +1,1 @@
+三段核心代码：parse_agent_intent 意图解析、match_plans 方案匹配、find_routes 转运搜索。每段代码精炼、可维护。

@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image2.png" x="965" y="30" width="181" height="50" preserveAspectRatio="xMidYMid meet"/>
+  <text x="60" y="72" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="32" font-weight="bold" fill="#1E293B">比价匹配与多维评分：FreightService</text>
+  <text x="600" y="73" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#64748B" letter-spacing="3">CORE ALGORITHM</text>
+
+  <!-- 6-step flow -->
+  <g font-family="'Microsoft YaHei', sans-serif" text-anchor="middle">
+    <rect x="40" y="105" width="185" height="60" rx="6" fill="#2563EB"/>
+    <text x="132" y="132" font-size="14" font-weight="bold" fill="#FFFFFF">输入订单</text>
+    <text x="132" y="150" font-size="11" fill="#BFDBFE">OrderRequest</text>
+    <text x="240" y="135" font-family="Arial, sans-serif" font-size="20" fill="#2563EB">→</text>
+
+    <rect x="260" y="105" width="185" height="60" rx="6" fill="#2563EB"/>
+    <text x="352" y="132" font-size="14" font-weight="bold" fill="#FFFFFF">方案匹配</text>
+    <text x="352" y="150" font-size="11" fill="#BFDBFE">Pandas 向量化四条件筛选</text>
+    <text x="460" y="135" font-family="Arial, sans-serif" font-size="20" fill="#2563EB">→</text>
+
+    <rect x="480" y="105" width="185" height="60" rx="6" fill="#2563EB"/>
+    <text x="572" y="132" font-size="14" font-weight="bold" fill="#FFFFFF">成本计算</text>
+    <text x="572" y="150" font-size="11" fill="#BFDBFE">max(Min, Rate×W)</text>
+    <text x="680" y="135" font-family="Arial, sans-serif" font-size="20" fill="#2563EB">→</text>
+
+    <rect x="700" y="105" width="185" height="60" rx="6" fill="#2563EB"/>
+    <text x="792" y="132" font-size="14" font-weight="bold" fill="#FFFFFF">时效过滤</text>
+    <text x="792" y="150" font-size="11" fill="#BFDBFE">max_days 约束</text>
+    <text x="900" y="135" font-family="Arial, sans-serif" font-size="20" fill="#2563EB">→</text>
+
+    <rect x="920" y="105" width="185" height="60" rx="6" fill="#2563EB"/>
+    <text x="1012" y="132" font-size="14" font-weight="bold" fill="#FFFFFF">三维评分</text>
+    <text x="1012" y="150" font-size="11" fill="#BFDBFE">cost/time/service</text>
+    <text x="1120" y="135" font-family="Arial, sans-serif" font-size="20" fill="#2563EB">→</text>
+
+    <rect x="1135" y="105" width="105" height="60" rx="6" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+    <text x="1187" y="132" font-size="14" font-weight="bold" fill="#2563EB">推荐</text>
+    <text x="1187" y="150" font-size="11" fill="#2563EB">最优方案</text>
+  </g>
+
+  <!-- Key formulas row -->
+  <g>
+    <rect x="60" y="190" width="580" height="155" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+    <text x="80" y="218" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="17" font-weight="bold" fill="#2563EB">核心公式</text>
+    <text x="80" y="248" font-family="Consolas, monospace" font-size="16" font-weight="bold" fill="#1E293B">total_cost = max(Min_Cost, Rate × Weight)</text>
+    <line x1="80" y1="260" x2="610" y2="260" stroke="#BFDBFE" stroke-width="1"/>
+    <text x="80" y="282" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">示例：100kg 货物，Rate=0.7132, Min_Cost=43.2272</text>
+    <text x="80" y="304" font-family="Consolas, monospace" font-size="13" fill="#1E293B">total_cost = max(43.2272, 0.7132 × 100) = max(43.23, 71.32) = $71.32</text>
+    <text x="80" y="328" font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#64748B">轻货(1kg)：最低费用生效保障承运商收益 · 重货(1000kg)：按实际重量计费体现规模效应</text>
+  </g>
+
+  <g>
+    <rect x="660" y="190" width="560" height="155" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="680" y="218" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="17" font-weight="bold" fill="#1E293B">三维加权评分</text>
+    <text x="680" y="248" font-family="Consolas, monospace" font-size="14" fill="#1E293B">Score = w₁×Cost_Score + w₂×Time_Score + w₃×Service_Score</text>
+    <line x1="680" y1="262" x2="1190" y2="262" stroke="#E2E8F0" stroke-width="1"/>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">
+      <text x="680" y="285">成本优先(cost)：w=(50%, 30%, 20%) — 最省钱方案排最前</text>
+      <text x="680" y="308">时效优先(time)：w=(30%, 50%, 20%) — 最快到达排最前</text>
+      <text x="680" y="331">均衡(balanced)：w=(40%, 30%, 30%) — 综合最优</text>
+    </g>
+  </g>
+
+  <!-- Key code snippet -->
+  <rect x="60" y="365" width="1160" height="200" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="80" y="392" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="16" font-weight="bold" fill="#1E293B">关键代码：方案匹配 + 推荐</text>
+  <g font-family="Consolas, monospace" font-size="12" fill="#475569">
+    <text x="80" y="418">def match_plans(order):                                          def recommend_plan(plans, max_days=None):</text>
+    <text x="80" y="436">    mask = (                                                          if max_days:</text>
+    <text x="80" y="454">        (df['Orig_Port'] == order.orig_port) &amp;                           plans = [p for p in plans</text>
+    <text x="80" y="472">        (df['Dest_Port'] == order.dest_port) &amp;                                   if p.transport_days &lt;= max_days]</text>
+    <text x="80" y="490">        (df['Min_Weight'] &lt;= order.weight) &amp;                            if not plans: return None   # 无满足方案</text>
+    <text x="80" y="508">        (df['Max_Weight'] &gt;= order.weight)                              best = sorted(plans, key=lambda x: x.total_cost)[0]</text>
+    <text x="80" y="526">    )                                                                return Recommendation(plan=best, reason=..., rank=1)</text>
+    <text x="80" y="544">    return df[mask].to_dict('records')    # 万级数据亚秒级</text>
+  </g>
+
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image3.png" x="0" y="654" width="1280" height="66" preserveAspectRatio="none"/>
+  <text x="1230" y="694" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#64748B">09 / 19</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image2.png" x="965" y="30" width="181" height="50" preserveAspectRatio="xMidYMid meet"/>
+  <text x="60" y="72" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="32" font-weight="bold" fill="#1E293B">不足与改进方案</text>
+  <text x="340" y="73" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#64748B" letter-spacing="3">GAPS &amp; IMPROVEMENTS</text>
+
+  <!-- 4 gap→improve pairs -->
+  <g>
+    <rect x="60" y="100" width="1160" height="115" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="60" y="100" width="50" height="115" rx="6" fill="#F59E0B"/>
+    <rect x="96" y="100" width="14" height="115" fill="#F59E0B"/>
+    <text x="85" y="163" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">1</text>
+    <text x="130" y="132" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="16" font-weight="bold" fill="#1E293B">NL 解析准确率 92.9%，极端口语化/歧义输入仍会失败</text>
+    <text x="130" y="158" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">不足：口语化表达、多义输入、混合语言等边界 case 尚不能 100% 覆盖</text>
+    <text x="130" y="184" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#2563EB">改进：引入 Few-shot 示例库，对高频歧义建立专项处理规则；考虑微调小型 NL 模型做前置意图分类</text>
+  </g>
+
+  <g>
+    <rect x="60" y="228" width="1160" height="115" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="60" y="228" width="50" height="115" rx="6" fill="#F59E0B"/>
+    <rect x="96" y="228" width="14" height="115" fill="#F59E0B"/>
+    <text x="85" y="291" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">2</text>
+    <text x="130" y="260" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="16" font-weight="bold" fill="#1E293B">部署依赖 Python 环境 + Node.js 构建，对非开发者不够友好</text>
+    <text x="130" y="286" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">不足：需要安装 Python 依赖、构建前端、启动服务，多步操作增加使用门槛</text>
+    <text x="130" y="312" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#2563EB">改进：打包为 Docker 镜像或单个 exe（PyInstaller + 内嵌静态文件）；提供云端 demo 地址在线访问</text>
+  </g>
+
+  <g>
+    <rect x="60" y="356" width="1160" height="115" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="60" y="356" width="50" height="115" rx="6" fill="#F59E0B"/>
+    <rect x="96" y="356" width="14" height="115" fill="#F59E0B"/>
+    <text x="85" y="419" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">3</text>
+    <text x="130" y="388" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="16" font-weight="bold" fill="#1E293B">数据覆盖有限：14 家承运商、8 个目的港，未接入实时报价</text>
+    <text x="130" y="414" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">不足：当前依赖静态 CSV 数据，无法获取承运商最新报价</text>
+    <text x="130" y="440" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#2563EB">改进：扩展报价格式适配器，研究对接实时物流 API（如 ShipEngine、Freightos）获取动态报价</text>
+  </g>
+
+  <g>
+    <rect x="60" y="484" width="1160" height="115" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="60" y="484" width="50" height="115" rx="6" fill="#F59E0B"/>
+    <rect x="96" y="484" width="14" height="115" fill="#F59E0B"/>
+    <text x="85" y="547" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">4</text>
+    <text x="130" y="516" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="16" font-weight="bold" fill="#1E293B">LLM 调用延迟 ~7s，用户体验可进一步优化</text>
+    <text x="130" y="542" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">不足：MiMo 推理模型 reasoning_tokens 消耗较大，LLM 路径感知延迟明显</text>
+    <text x="130" y="568" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#2563EB">改进：流式输出(SSE)逐 token 展示；前端骨架屏 + 处理动画减少等待焦虑；正则快速路径已覆盖 80%(&lt;50ms)</text>
+  </g>
+
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image3.png" x="0" y="654" width="1280" height="66" preserveAspectRatio="none"/>
+  <text x="1230" y="694" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#64748B">18 / 19</text>
+</svg>

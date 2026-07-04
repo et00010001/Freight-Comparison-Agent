@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image2.png" x="965" y="30" width="181" height="50" preserveAspectRatio="xMidYMid meet"/>
+  <text x="60" y="72" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="32" font-weight="bold" fill="#1E293B">关键代码逻辑</text>
+  <text x="280" y="73" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#64748B" letter-spacing="3">KEY CODE WALKTHROUGH</text>
+
+  <!-- Card 1: LLM parse_agent_intent -->
+  <g>
+    <rect x="60" y="100" width="375" height="500" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="60" y="100" width="375" height="36" rx="6" fill="#2563EB"/>
+    <rect x="60" y="124" width="375" height="12" fill="#2563EB"/>
+    <text x="247" y="125" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">LLM 意图解析 parse_agent_intent()</text>
+    <text x="80" y="165" font-family="'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#64748B">llm_service.py (1,869行)</text>
+    <g font-family="Consolas, monospace" font-size="11" fill="#475569">
+      <text x="80" y="192">def parse_agent_intent(message):</text>
+      <text x="95" y="210"># 快速路径：正则 &lt;50ms</text>
+      <text x="95" y="228">regex = _fallback_parse(message)</text>
+      <text x="95" y="246">if all(regex): return regex</text>
+      <text x="95" y="270"># LLM 路径：temperature=0.1</text>
+      <text x="95" y="288">resp = client.chat.completions.create(</text>
+      <text x="110" y="306">model="mimo-v2.5-pro",</text>
+      <text x="110" y="324">temperature=0.1, max_tokens=4000)</text>
+      <text x="95" y="348">json = _extract_json(content)</text>
+      <text x="95" y="366">parsed = _safe_parse_json(json)</text>
+      <text x="95" y="390"># Fallback：LLM失败→静态解析</text>
+      <text x="95" y="408">if not parsed: parsed = classify_intent()</text>
+      <text x="95" y="432"># 统一合并 partial_order</text>
+      <text x="95" y="450">return _merge_and_finalize(parsed)</text>
+    </g>
+    <line x1="80" y1="470" x2="405" y2="470" stroke="#E2E8F0" stroke-width="1"/>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="11" fill="#64748B">
+      <text x="80" y="490">三层策略：正则→LLM→fallback</text>
+      <text x="80" y="508">温度 0.1 保证输出稳定</text>
+      <text x="80" y="526">_validate_ports() 逐字段校验纠正</text>
+    </g>
+  </g>
+
+  <!-- Card 2: FreightService -->
+  <g>
+    <rect x="452" y="100" width="375" height="500" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="452" y="100" width="375" height="36" rx="6" fill="#2563EB"/>
+    <rect x="452" y="124" width="375" height="12" fill="#2563EB"/>
+    <text x="639" y="125" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">比价匹配与推荐 freight_service.py</text>
+    <text x="472" y="165" font-family="'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#64748B">freight_service.py (868行)</text>
+    <g font-family="Consolas, monospace" font-size="11" fill="#475569">
+      <text x="472" y="192">def match_plans(order):</text>
+      <text x="487" y="210">mask = (Port==orig &amp; Port==dest</text>
+      <text x="487" y="228">    &amp; MinW&lt;=w &amp; MaxW>=w)</text>
+      <text x="487" y="246">return df[mask].to_records()</text>
+      <text x="487" y="270">def calculate_cost(rate, min_c, w):</text>
+      <text x="487" y="288">return max(min_cost, rate * w)</text>
+      <text x="487" y="312">def score_plan(plan, weights):</text>
+      <text x="487" y="330">s = w1*cost_score + w2*time_score</text>
+      <text x="487" y="348">    + w3*service_score</text>
+      <text x="487" y="366">return s  # 0.0-1.0</text>
+      <text x="487" y="390">def recommend(plans, max_days):</text>
+      <text x="487" y="408">if max_days: plans = filter(plans)</text>
+      <text x="487" y="426">best = sorted(plans, key=cost)[0]</text>
+      <text x="487" y="444">return Recommendation(best, reason)</text>
+    </g>
+    <line x1="472" y1="468" x2="797" y2="468" stroke="#E2E8F0" stroke-width="1"/>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="11" fill="#64748B">
+      <text x="472" y="488">Pandas 向量化筛选，亚秒级</text>
+      <text x="472" y="506">三维评分支持3种优先级</text>
+      <text x="472" y="524">LRU 缓存 100 条重复查询</text>
+    </g>
+  </g>
+
+  <!-- Card 3: GraphRouter -->
+  <g>
+    <rect x="845" y="100" width="375" height="500" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="845" y="100" width="375" height="36" rx="6" fill="#2563EB"/>
+    <rect x="845" y="124" width="375" height="12" fill="#2563EB"/>
+    <text x="1032" y="125" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">转运路由 graph_router.py</text>
+    <text x="865" y="165" font-family="'Microsoft YaHei', sans-serif" font-size="12" font-weight="600" fill="#64748B">graph_router.py (326行)</text>
+    <g font-family="Consolas, monospace" font-size="11" fill="#475569">
+      <text x="865" y="192">def find_routes(weight, orig, dest):</text>
+      <text x="880" y="210">queue = deque([(orig, [], 0, 0)])</text>
+      <text x="880" y="228">visited = set([orig])</text>
+      <text x="880" y="252">while queue:</text>
+      <text x="880" y="270">    port, path, cost, days = pop()</text>
+      <text x="880" y="288">    if port == dest: routes.append(...)</text>
+      <text x="880" y="312">    for next_port in all_ports:</text>
+      <text x="880" y="330">        leg = match(port→next_port)</text>
+      <text x="880" y="348">        if leg and next not in visited:</text>
+      <text x="880" y="366">           queue.append((next, [...],</text>
+      <text x="880" y="384">             cost+leg.cost, days+leg.days+1))</text>
+      <text x="880" y="408">sorted(routes, key=cost)</text>
+      <text x="880" y="426">if no match: return fallback_transfer</text>
+    </g>
+    <line x1="865" y1="450" x2="1190" y2="450" stroke="#E2E8F0" stroke-width="1"/>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="11" fill="#64748B">
+      <text x="865" y="470">BFS 队列驱动，逐层匹配报价</text>
+      <text x="865" y="488">转运惩罚 1天/hop，最大深度 3</text>
+      <text x="865" y="506">每段独立计费，累计总成本/天数</text>
+    </g>
+  </g>
+
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image3.png" x="0" y="654" width="1280" height="66" preserveAspectRatio="none"/>
+  <text x="1230" y="694" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#64748B">11 / 19</text>
+</svg>

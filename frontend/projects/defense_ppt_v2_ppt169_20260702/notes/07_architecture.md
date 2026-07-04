@@ -1,0 +1,1 @@
+五层架构：Vue 3 前端层→FastAPI API 层→LLMService 智能体层→FreightService 业务层→SQLite/CSV 数据层。各层解耦、可独立测试。总计约 5,500 行 Python + 900 行 Vue。

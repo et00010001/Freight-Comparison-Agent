@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image2.png" x="965" y="30" width="181" height="50" preserveAspectRatio="xMidYMid meet"/>
+
+  <g text-anchor="middle">
+    <rect x="440" y="220" width="400" height="3" rx="1.5" fill="#2563EB"/>
+    <text x="640" y="310" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="64" font-weight="bold" fill="#1E293B">谢谢</text>
+    <text x="640" y="375" font-family="Arial, sans-serif" font-size="22" font-weight="600" fill="#64748B" letter-spacing="6">THANK YOU</text>
+    <line x1="540" y1="400" x2="740" y2="400" stroke="#E2E8F0" stroke-width="1"/>
+
+    <text x="640" y="450" font-family="'Microsoft YaHei', sans-serif" font-size="20" fill="#475569">基于大模型的运输方案比价与优化智能体</text>
+    <text x="640" y="485" font-family="Arial, sans-serif" font-size="15" fill="#94A3B8">Freight Comparison and Optimization Agent</text>
+
+    <text x="640" y="545" font-family="'Microsoft YaHei', sans-serif" font-size="17" fill="#475569">华南理工大学软件学院 · 团队 PeppaPigFamily</text>
+    <text x="640" y="580" font-family="'Microsoft YaHei', sans-serif" font-size="15" fill="#64748B">邱卓昕 · 江梓杰 · 江皓然 · 沈飞扬</text>
+    <text x="640" y="615" font-family="'Microsoft YaHei', sans-serif" font-size="15" fill="#64748B">指导教师：郭芬、杜卿 · SCUT 2026</text>
+  </g>
+
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image3.png" x="0" y="654" width="1280" height="66" preserveAspectRatio="none"/>
+  <text x="1230" y="694" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#64748B">19 / 19</text>
+</svg>

@@ -1,0 +1,24 @@
+[
+  {
+    "index": 1,
+    "filename": "image_001.png",
+    "original_filename": "image_001.png",
+    "asset_kind": "bitmap",
+    "svg_renderable": true,
+    "pptx_native_supported": true,
+    "pixel_width": 2559,
+    "pixel_height": 1527,
+    "pixel_ratio": 1.675835,
+    "relationship_id": "rId8",
+    "source_target": "media/image1.png",
+    "source_path": "word/media/image1.png",
+    "source_ext": ".png",
+    "source_sha256": "470f48b761ce4e43d20ca64a3e9bd1b6bc3771db0e9a6e8b099115945b50cafb",
+    "source_kind": "drawing",
+    "display_width_emu": 5264785,
+    "display_height_emu": 3141980,
+    "display_width_in": 5.7576,
+    "display_height_in": 3.4361,
+    "display_ratio": 1.675627
+  }
+]

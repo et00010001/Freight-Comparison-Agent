@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image2.png" x="965" y="30" width="181" height="50" preserveAspectRatio="xMidYMid meet"/>
+  <text x="60" y="72" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="32" font-weight="bold" fill="#1E293B">小组分工与工作量</text>
+  <text x="340" y="73" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#64748B" letter-spacing="3">TEAM &amp; WORKLOAD</text>
+
+  <!-- 4 person cards -->
+  <!-- 邱卓昕 -->
+  <g>
+    <rect x="60" y="105" width="275" height="500" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="60" y="105" width="275" height="56" rx="8" fill="#2563EB"/>
+    <rect x="60" y="149" width="275" height="12" fill="#2563EB"/>
+    <text x="197" y="140" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">邱卓昕</text>
+    <text x="197" y="185" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="15" font-weight="600" fill="#2563EB">项目经理 · 25%</text>
+    <line x1="90" y1="200" x2="305" y2="200" stroke="#E2E8F0" stroke-width="1"/>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">
+      <text x="85" y="228">需求拆解与文档撰写</text>
+      <text x="85" y="255">接口规范协调</text>
+      <text x="85" y="282">前后端+AI+测试联调收口</text>
+      <text x="85" y="309">答辩PPT与汇报主线</text>
+      <text x="85" y="336">6周迭代计划管理</text>
+    </g>
+    <line x1="90" y1="355" x2="305" y2="355" stroke="#E2E8F0" stroke-width="1"/>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#64748B">
+      <text x="85" y="378">交付物：</text>
+      <text x="85" y="398">· 需求分析说明书</text>
+      <text x="85" y="418">· 项目计划书</text>
+      <text x="85" y="438">· 答辩PPT</text>
+      <text x="85" y="458">· 验收清单</text>
+    </g>
+  </g>
+
+  <!-- 江梓杰 -->
+  <g>
+    <rect x="355" y="105" width="275" height="500" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="355" y="105" width="275" height="56" rx="8" fill="#2563EB"/>
+    <rect x="355" y="149" width="275" height="12" fill="#2563EB"/>
+    <text x="492" y="140" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">江梓杰</text>
+    <text x="492" y="185" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="15" font-weight="600" fill="#2563EB">前端开发 · 25%</text>
+    <line x1="385" y1="200" x2="600" y2="200" stroke="#E2E8F0" stroke-width="1"/>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">
+      <text x="380" y="228">Vue 3 工作台架构搭建</text>
+      <text x="380" y="255">12个组件开发：</text>
+      <text x="380" y="282">QueryComposer、PlanList</text>
+      <text x="380" y="309">RecommendationSummary</text>
+      <text x="380" y="336">HistoryDrawer等</text>
+    </g>
+    <line x1="385" y1="355" x2="600" y2="355" stroke="#E2E8F0" stroke-width="1"/>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#64748B">
+      <text x="380" y="378">交付物：</text>
+      <text x="380" y="398">· 可操作工作台</text>
+      <text x="380" y="418">· 响应式布局适配</text>
+      <text x="380" y="438">· Element Plus 集成</text>
+      <text x="380" y="458">· 前后端联调</text>
+    </g>
+  </g>
+
+  <!-- 江皓然 -->
+  <g>
+    <rect x="650" y="105" width="275" height="500" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="650" y="105" width="275" height="56" rx="8" fill="#2563EB"/>
+    <rect x="650" y="149" width="275" height="12" fill="#2563EB"/>
+    <text x="787" y="140" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">江皓然</text>
+    <text x="787" y="185" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="15" font-weight="600" fill="#2563EB">AI算法 · 30%</text>
+    <line x1="680" y1="200" x2="895" y2="200" stroke="#E2E8F0" stroke-width="1"/>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">
+      <text x="675" y="228">LLMService 意图解析引擎</text>
+      <text x="675" y="255">ToolManager 工具调用框架</text>
+      <text x="675" y="282">多轮槽位补全与Session</text>
+      <text x="675" y="309">GraphRouter 转运路由</text>
+      <text x="675" y="336">提示词设计与迭代优化</text>
+    </g>
+    <line x1="680" y1="355" x2="895" y2="355" stroke="#E2E8F0" stroke-width="1"/>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#64748B">
+      <text x="675" y="378">交付物：</text>
+      <text x="675" y="398">· LLMService 1,869行</text>
+      <text x="675" y="418">· ToolManager 386行</text>
+      <text x="675" y="438">· GraphRouter 326行</text>
+      <text x="675" y="458">· Prompt设计文档</text>
+    </g>
+  </g>
+
+  <!-- 沈飞扬 -->
+  <g>
+    <rect x="945" y="105" width="275" height="500" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="945" y="105" width="275" height="56" rx="8" fill="#2563EB"/>
+    <rect x="945" y="149" width="275" height="12" fill="#2563EB"/>
+    <text x="1082" y="140" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="20" font-weight="bold" fill="#FFFFFF">沈飞扬</text>
+    <text x="1082" y="185" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="15" font-weight="600" fill="#2563EB">测试 · 20%</text>
+    <line x1="975" y1="200" x2="1190" y2="200" stroke="#E2E8F0" stroke-width="1"/>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">
+      <text x="970" y="228">500条基线NL测试用例</text>
+      <text x="970" y="255">300条分层测试集构建</text>
+      <text x="970" y="282">异常边界BadCase回归</text>
+      <text x="970" y="309">端口映射与承运商验证</text>
+      <text x="970" y="336">测试数据脚本生成</text>
+    </g>
+    <line x1="975" y1="355" x2="1190" y2="355" stroke="#E2E8F0" stroke-width="1"/>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#64748B">
+      <text x="970" y="378">交付物：</text>
+      <text x="970" y="398">· 基线评测报告</text>
+      <text x="970" y="418">· 测试报告</text>
+      <text x="970" y="438">· 优化报告</text>
+      <text x="970" y="458">· BadCase分析</text>
+    </g>
+  </g>
+
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image3.png" x="0" y="654" width="1280" height="66" preserveAspectRatio="none"/>
+  <text x="1230" y="694" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#64748B">14 / 19</text>
+</svg>

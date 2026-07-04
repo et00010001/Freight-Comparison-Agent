@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image2.png" x="965" y="30" width="181" height="50" preserveAspectRatio="xMidYMid meet"/>
+  <text x="60" y="72" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="32" font-weight="bold" fill="#1E293B">分层系统架构</text>
+  <text x="300" y="73" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#64748B" letter-spacing="3">SYSTEM ARCHITECTURE</text>
+
+  <!-- Layer 1: Frontend -->
+  <g>
+    <rect x="60" y="100" width="1160" height="85" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+    <rect x="60" y="100" width="40" height="85" rx="6" fill="#2563EB"/>
+    <rect x="86" y="100" width="14" height="85" fill="#2563EB"/>
+    <text x="80" y="148" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">01</text>
+    <text x="130" y="130" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="17" font-weight="bold" fill="#1E293B">前端层 — Vue 3 + Element Plus + Vite</text>
+    <text x="130" y="152" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">QueryComposer（NL + 表单双入口）· PlanList · RecommendationSummary · ProcessingTimeline · HistoryDrawer · AssistantBubble · DataManager</text>
+    <text x="130" y="172" font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#94A3B8">12 个独立组件 · 响应式布局 · port 3000 开发 → build 输出至 backend/static/</text>
+  </g>
+
+  <!-- Layer 2: API -->
+  <g>
+    <rect x="60" y="198" width="1160" height="85" rx="6" fill="#F0FDFA" stroke="#99F6E4" stroke-width="1"/>
+    <rect x="60" y="198" width="40" height="85" rx="6" fill="#0FB5BA"/>
+    <rect x="86" y="198" width="14" height="85" fill="#0FB5BA"/>
+    <text x="80" y="246" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">02</text>
+    <text x="130" y="228" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="17" font-weight="bold" fill="#1E293B">API 层 — FastAPI + Uvicorn (port 8000)</text>
+    <text x="130" y="250" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">/api/compare · /api/agentic_chat · /api/chat · /api/ports · /api/statistics · /api/data_preview · /api/export(_docx) · /api/upload_data</text>
+    <text x="130" y="270" font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#94A3B8">CORS 全开放 · 用户自定义 LLM 凭证(X-API-Key, X-Base-URL, X-Model) · get_user_llm() 动态创建 LLMService</text>
+  </g>
+
+  <!-- Layer 3: Agent -->
+  <g>
+    <rect x="60" y="296" width="1160" height="85" rx="6" fill="#EEF2FF" stroke="#C7D2FE" stroke-width="1"/>
+    <rect x="60" y="296" width="40" height="85" rx="6" fill="#6366F1"/>
+    <rect x="86" y="296" width="14" height="85" fill="#6366F1"/>
+    <text x="80" y="344" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">03</text>
+    <text x="130" y="326" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="17" font-weight="bold" fill="#1E293B">智能体层 — LLMService + ToolManager + Agentic Chat</text>
+    <text x="130" y="348" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">parse_agent_intent() 意图识别 · 字段抽取 · 多轮槽位补全 · 6 个注册工具（compare_freight/get_ports/get_statistics/export_report/explain_cost/compare_carriers）</text>
+    <text x="130" y="368" font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#94A3B8">MiMo v2.5-pro · temperature=0.1 · max_tokens=4000 · 三层解析策略：正则 → LLM → 静态 fallback</text>
+  </g>
+
+  <!-- Layer 4: Business -->
+  <g>
+    <rect x="60" y="394" width="1160" height="85" rx="6" fill="#FFF7ED" stroke="#FDE68A" stroke-width="1"/>
+    <rect x="60" y="394" width="40" height="85" rx="6" fill="#F59E0B"/>
+    <rect x="86" y="394" width="14" height="85" fill="#F59E0B"/>
+    <text x="80" y="442" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">04</text>
+    <text x="130" y="424" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="17" font-weight="bold" fill="#1E293B">业务层 — FreightService + GraphRouter + 多维评分</text>
+    <text x="130" y="446" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">match_plans() Pandas 向量化筛选 · calculate_cost() 计费公式 · 三维加权评分(cost/time/balanced) · BFS 转运搜索</text>
+    <text x="130" y="466" font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#94A3B8">LRU 缓存(max 100) · 转运惩罚 1天/hop · fallback 次优推荐 · 最大深度 3 跳</text>
+  </g>
+
+  <!-- Layer 5: Data -->
+  <g>
+    <rect x="60" y="492" width="1160" height="70" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="60" y="492" width="40" height="70" rx="6" fill="#64748B"/>
+    <rect x="86" y="492" width="14" height="70" fill="#64748B"/>
+    <text x="80" y="533" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF">05</text>
+    <text x="130" y="522" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="17" font-weight="bold" fill="#1E293B">数据层 — SQLite(主) + CSV(降级) 双模式</text>
+    <text x="130" y="544" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">9,556 条运行态报价 · 14 承运商 · 8 目的港 · DBDataStore / CSVDataStore 实现同一 BaseDataStore 抽象接口</text>
+  </g>
+
+  <!-- Right: key stats -->
+  <g font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#64748B">
+    <text x="60" y="605">llm_service.py 1,869 行 · freight_service.py 868 行 · graph_router.py 326 行 · tools.py 386 行 · main.py 1,518 行 · App.vue 919 行</text>
+  </g>
+
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image3.png" x="0" y="654" width="1280" height="66" preserveAspectRatio="none"/>
+  <text x="1230" y="694" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#64748B">07 / 19</text>
+</svg>

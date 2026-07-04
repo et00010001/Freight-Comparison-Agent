@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image2.png" x="965" y="30" width="181" height="50" preserveAspectRatio="xMidYMid meet"/>
+  <text x="60" y="72" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="32" font-weight="bold" fill="#1E293B">转运路由引擎：GraphRouter</text>
+  <text x="460" y="73" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#64748B" letter-spacing="3">TRANSFER ROUTING</text>
+
+  <!-- Problem / Solution -->
+  <g>
+    <rect x="60" y="100" width="560" height="70" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="80" y="125" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="bold" fill="#64748B">问题</text>
+    <text x="80" y="148" font-family="'Microsoft YaHei', sans-serif" font-size="14" fill="#475569">match_plans() 直达为 0 → 传统方案只返回"无方案"，用户体验断崖式下降</text>
+  </g>
+  <g>
+    <rect x="660" y="100" width="560" height="70" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+    <text x="680" y="125" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="bold" fill="#2563EB">解决方案</text>
+    <text x="680" y="148" font-family="'Microsoft YaHei', sans-serif" font-size="14" fill="#475569">GraphRouter.find_routes() BFS 搜索可行转运路径 → 自动返回转运方案或次优推荐</text>
+  </g>
+
+  <!-- BFS Search flow -->
+  <text x="60" y="210" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="18" font-weight="bold" fill="#1E293B">BFS 转运搜索策略</text>
+  <g font-family="'Microsoft YaHei', sans-serif" font-size="14" fill="#475569">
+    <rect x="60" y="230" width="560" height="36" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="80" y="254">① 以起运港为起点，BFS 逐层搜索可达目的港的中转路径</text>
+    <rect x="60" y="272" width="560" height="36" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="80" y="296">② 每段独立匹配承运商报价（港口 + 重量区间），累计成本与天数</text>
+    <rect x="60" y="314" width="560" height="36" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="80" y="338">③ 转运惩罚 1 天/hop · 最大深度 3 跳 · 成本最优路径优先</text>
+    <rect x="60" y="356" width="560" height="36" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="80" y="380">④ 满足时效的 → 按总成本排序推荐 · 不满足的 → 次优 fallback + 原因说明</text>
+  </g>
+
+  <!-- Route example -->
+  <rect x="660" y="230" width="560" height="240" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="680" y="260" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="16" font-weight="bold" fill="#1E293B">转运示例</text>
+  <g font-family="'Microsoft YaHei', sans-serif" font-size="14" fill="#475569">
+    <text x="680" y="295">PORT08 → PORT09 无直达</text>
+    <text x="680" y="325">BFS 发现：PORT08 → PORT05 → PORT09</text>
+    <text x="680" y="360" font-family="Consolas, monospace" font-size="13">第1段：PORT08 → PORT05 · V444_6</text>
+    <text x="680" y="382" font-family="Consolas, monospace" font-size="13">    AIR 空运 · 1天 · $45.00</text>
+    <text x="680" y="412" font-family="Consolas, monospace" font-size="13">第2段：PORT05 → PORT09 · V444_6</text>
+    <text x="680" y="434" font-family="Consolas, monospace" font-size="13">    AIR 空运 · 1天 · $55.00</text>
+    <text x="680" y="460" font-family="'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#2563EB">总成本 $100.00 · 总耗时 3 天(2+1转运) · 2跳</text>
+  </g>
+
+  <!-- Code stats -->
+  <rect x="60" y="475" width="1160" height="90" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="80" y="502" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="bold" fill="#1E293B">代码结构（graph_router.py 326 行）</text>
+  <g font-family="Consolas, monospace" font-size="13" fill="#475569">
+    <text x="80" y="528">class GraphRouter:  __init__(data_store) · find_routes(weight, orig, dest, max_days) · _bfs_search() · _build_transfer_route()</text>
+    <text x="80" y="550">核心方法：find_routes() 40 行 · _bfs_search() 65 行 · 支持 weight_limit、transfer_penalty_days、max_depth 可配置参数</text>
+  </g>
+
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image3.png" x="0" y="654" width="1280" height="66" preserveAspectRatio="none"/>
+  <text x="1230" y="694" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#64748B">10 / 19</text>
+</svg>

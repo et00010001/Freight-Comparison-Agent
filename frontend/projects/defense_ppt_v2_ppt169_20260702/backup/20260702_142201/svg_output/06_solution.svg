@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image2.png" x="965" y="30" width="181" height="50" preserveAspectRatio="xMidYMid meet"/>
+  <text x="60" y="72" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="32" font-weight="bold" fill="#1E293B">总体方案：从需求输入到方案推荐</text>
+  <text x="540" y="73" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#64748B" letter-spacing="3">SOLUTION OVERVIEW</text>
+
+  <!-- 5-step pipeline -->
+  <g>
+    <!-- Step 1 -->
+    <rect x="60" y="110" width="215" height="130" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="60" y="110" width="215" height="38" rx="8" fill="#2563EB"/>
+    <rect x="60" y="136" width="215" height="12" fill="#2563EB"/>
+    <text x="167" y="136" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">① 输入需求</text>
+    <text x="167" y="172" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#475569">自然语言</text>
+    <text x="167" y="192" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#475569">+ 结构化表单</text>
+    <text x="167" y="220" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="11" fill="#94A3B8">双入口降低门槛</text>
+
+    <!-- Arrow -->
+    <text x="290" y="175" font-family="Arial, sans-serif" font-size="24" fill="#2563EB">→</text>
+
+    <!-- Step 2 -->
+    <rect x="315" y="110" width="215" height="130" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="315" y="110" width="215" height="38" rx="8" fill="#2563EB"/>
+    <rect x="315" y="136" width="215" height="12" fill="#2563EB"/>
+    <text x="422" y="136" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">② AI 解析</text>
+    <text x="422" y="172" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#475569">意图识别 + 字段抽取</text>
+    <text x="422" y="192" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#475569">缺失槽位追问补全</text>
+    <text x="422" y="220" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="11" fill="#94A3B8">LLM + 正则 fallback</text>
+
+    <text x="545" y="175" font-family="Arial, sans-serif" font-size="24" fill="#2563EB">→</text>
+
+    <!-- Step 3 -->
+    <rect x="570" y="110" width="215" height="130" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="570" y="110" width="215" height="38" rx="8" fill="#2563EB"/>
+    <rect x="570" y="136" width="215" height="12" fill="#2563EB"/>
+    <text x="677" y="136" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">③ 匹配报价</text>
+    <text x="677" y="172" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#475569">港口 + 重量区间</text>
+    <text x="677" y="192" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#475569">Pandas 向量化筛选</text>
+    <text x="677" y="220" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="11" fill="#94A3B8">万级数据亚秒级</text>
+
+    <text x="800" y="175" font-family="Arial, sans-serif" font-size="24" fill="#2563EB">→</text>
+
+    <!-- Step 4 -->
+    <rect x="825" y="110" width="215" height="130" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="825" y="110" width="215" height="38" rx="8" fill="#2563EB"/>
+    <rect x="825" y="136" width="215" height="12" fill="#2563EB"/>
+    <text x="932" y="136" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">④ 计算评分</text>
+    <text x="932" y="172" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#475569">Cost = max(Min, Rate×W)</text>
+    <text x="932" y="192" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#475569">三维加权评分</text>
+    <text x="932" y="220" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="11" fill="#94A3B8">cost/time/balanced</text>
+
+    <text x="1055" y="175" font-family="Arial, sans-serif" font-size="24" fill="#2563EB">→</text>
+
+    <!-- Step 5 -->
+    <rect x="1080" y="110" width="140" height="130" rx="8" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+    <text x="1150" y="145" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="bold" fill="#2563EB">⑤ 推荐</text>
+    <text x="1150" y="170" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#475569">最优方案</text>
+    <text x="1150" y="190" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#475569">+ 解释</text>
+    <text x="1150" y="215" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="11" fill="#2563EB">+ 导出报告</text>
+  </g>
+
+  <!-- Key formula highlight -->
+  <rect x="60" y="270" width="560" height="100" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <text x="80" y="300" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="16" font-weight="bold" fill="#2563EB">核心计费公式</text>
+  <text x="80" y="330" font-family="Consolas, monospace" font-size="22" font-weight="bold" fill="#1E293B">total_cost = max(Min_Cost, Rate × Weight)</text>
+  <text x="80" y="355" font-family="'Microsoft YaHei', sans-serif" font-size="12" fill="#64748B">轻货：最低费用保障承运商收益 · 重货：按实际重量计费体现规模效应 · 费率 4 位小数，费用 2 位小数</text>
+
+  <!-- Transfer routing highlight -->
+  <rect x="660" y="270" width="560" height="100" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="680" y="300" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="16" font-weight="bold" fill="#1E293B">转运路由引擎</text>
+  <text x="680" y="328" font-family="'Microsoft YaHei', sans-serif" font-size="14" fill="#475569">无直达路线时 BFS 搜索可行转运路径，每段独立匹配承运商报价</text>
+  <text x="680" y="352" font-family="'Microsoft YaHei', sans-serif" font-size="14" fill="#475569">转运惩罚 1 天 / hop，最大深度 3 跳，自动返回次优推荐而非空结果</text>
+
+  <!-- Key features -->
+  <text x="60" y="420" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="16" font-weight="bold" fill="#1E293B">关键设计决策</text>
+  <g font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">
+    <rect x="60" y="440" width="370" height="36" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="80" y="463">LLM 负责理解与表达，规则引擎保证计算 100% 准确</text>
+    <rect x="450" y="440" width="370" height="36" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="470" y="463">三层解析策略：正则快速路径 → LLM → 静态 rules fallback</text>
+    <rect x="60" y="484" width="370" height="36" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="80" y="507">三维加权评分支持 cost/time/balanced 三种优先级偏好</text>
+    <rect x="450" y="484" width="370" height="36" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="470" y="507">LLM 生成推荐理由 + 模板兜底，确保永不"空回复"</text>
+  </g>
+
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image3.png" x="0" y="654" width="1280" height="66" preserveAspectRatio="none"/>
+  <text x="1230" y="694" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#64748B">06 / 19</text>
+</svg>

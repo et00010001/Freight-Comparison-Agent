@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image2.png" x="965" y="30" width="181" height="50" preserveAspectRatio="xMidYMid meet"/>
+  <text x="60" y="72" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="32" font-weight="bold" fill="#1E293B">项目背景与行业痛点</text>
+  <text x="380" y="73" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#64748B" letter-spacing="3">WHY WE BUILT IT</text>
+
+  <!-- Left: Traditional -->
+  <rect x="60" y="105" width="560" height="42" rx="4" fill="#F1F5F9"/>
+  <text x="80" y="133" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="17" font-weight="bold" fill="#64748B">传统人工流程</text>
+  <g font-family="'Microsoft YaHei', sans-serif" font-size="15" fill="#475569">
+    <rect x="60" y="155" width="560" height="44" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="80" y="183">① 收集多份承运商报价表，逐一查阅比对</text>
+    <rect x="60" y="205" width="560" height="44" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="80" y="233">② 按港口、重量区间、时效要求手工筛选</text>
+    <rect x="60" y="255" width="560" height="44" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="80" y="283">③ 逐项套用计费公式，人工核算比较</text>
+    <rect x="60" y="305" width="560" height="44" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="80" y="333">④ 人工解释推荐理由，数据更新后重做</text>
+  </g>
+  <text x="340" y="378" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#94A3B8">耗时长 · 易出错 · 门槛高 · 缺解释</text>
+
+  <!-- Divider -->
+  <line x1="640" y1="105" x2="640" y2="385" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="4,4"/>
+  <rect x="627" y="235" width="26" height="26" rx="6" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="640" y="253" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="bold" fill="#94A3B8">VS</text>
+
+  <!-- Right: Our system -->
+  <rect x="660" y="105" width="560" height="42" rx="4" fill="#EFF6FF"/>
+  <text x="680" y="133" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="17" font-weight="bold" fill="#2563EB">本系统 AI 智能流程</text>
+  <g font-family="'Microsoft YaHei', sans-serif" font-size="15" fill="#475569">
+    <rect x="660" y="155" width="560" height="44" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="680" y="183">① 自然语言或表单输入需求，一句话搞定</text>
+    <rect x="660" y="205" width="560" height="44" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="680" y="233">② AI 字段抽取 + 缺失信息主动追问补全</text>
+    <rect x="660" y="255" width="560" height="44" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="680" y="283">③ 自动匹配承运商报价，亚秒级计算比对</text>
+    <rect x="660" y="305" width="560" height="44" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="680" y="333">④ 费用、时效、服务综合评分 + AI 推荐理由</text>
+  </g>
+  <text x="940" y="378" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#2563EB">秒级响应 · 100% 准确 · NL 入口 · 有解释</text>
+
+  <!-- Pain point tags -->
+  <g font-family="'Microsoft YaHei', sans-serif" font-size="14" font-weight="600">
+    <rect x="60" y="415" width="270" height="46" rx="23" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="195" y="444" text-anchor="middle" fill="#64748B">报价表分散难汇总</text>
+    <rect x="345" y="415" width="270" height="46" rx="23" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="480" y="444" text-anchor="middle" fill="#64748B">组合条件复杂易错</text>
+    <rect x="630" y="415" width="270" height="46" rx="23" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="765" y="444" text-anchor="middle" fill="#64748B">结构化输入门槛高</text>
+    <rect x="915" y="415" width="270" height="46" rx="23" fill="#F1F5F9" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="1050" y="444" text-anchor="middle" fill="#64748B">推荐结果缺少解释</text>
+  </g>
+
+  <!-- Timeline -->
+  <text x="60" y="510" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="16" font-weight="bold" fill="#1E293B">六周开发迭代</text>
+  <rect x="60" y="522" width="1160" height="56" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <g font-family="'Microsoft YaHei', sans-serif" font-size="13" text-anchor="middle">
+    <text x="210" y="548" font-weight="600" fill="#2563EB">WEEK 1-2</text>
+    <text x="210" y="566" font-size="11" fill="#64748B">MVP 和基线 · 需求文档 · 前后端联调</text>
+    <text x="500" y="548" font-weight="600" fill="#2563EB">WEEK 3-4</text>
+    <text x="500" y="566" font-size="11" fill="#64748B">AI 增强 · Agent 工具框架 · 数据万级扩展</text>
+    <text x="790" y="548" font-weight="600" fill="#2563EB">WEEK 5-6</text>
+    <text x="790" y="566" font-size="11" fill="#64748B">BadCase 修复 · 转运/次优推荐 · 开箱即用</text>
+    <text x="1050" y="548" font-weight="600" fill="#2563EB">交付</text>
+    <text x="1050" y="566" font-size="11" fill="#64748B">演示 + 测试 + 文档闭环</text>
+  </g>
+
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image3.png" x="0" y="654" width="1280" height="66" preserveAspectRatio="none"/>
+  <text x="1230" y="694" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#64748B">03 / 19</text>
+</svg>

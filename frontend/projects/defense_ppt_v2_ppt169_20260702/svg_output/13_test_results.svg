@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image2.png" x="965" y="30" width="181" height="50" preserveAspectRatio="xMidYMid meet"/>
+  <text x="60" y="72" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="32" font-weight="bold" fill="#1E293B">测试成果</text>
+  <text x="220" y="73" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#64748B" letter-spacing="3">TEST RESULTS</text>
+
+  <!-- KPI row: 4 big numbers -->
+  <g text-anchor="middle">
+    <rect x="60" y="95" width="270" height="85" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+    <text x="195" y="135" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#2563EB">100%</text>
+    <text x="195" y="160" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">方案匹配准确率</text>
+
+    <rect x="345" y="95" width="270" height="85" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+    <text x="480" y="135" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#2563EB">100%</text>
+    <text x="480" y="160" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">运费计算准确率</text>
+
+    <rect x="630" y="95" width="270" height="85" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+    <text x="765" y="135" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#2563EB">92.9%</text>
+    <text x="765" y="160" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">NL 意图解析准确率</text>
+
+    <rect x="915" y="95" width="270" height="85" rx="8" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+    <text x="1050" y="135" font-family="Arial, sans-serif" font-size="36" font-weight="bold" fill="#2563EB">&lt; 2s</text>
+    <text x="1050" y="160" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">端到端响应时间</text>
+  </g>
+
+  <!-- Layered test structure -->
+  <text x="60" y="225" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="18" font-weight="bold" fill="#1E293B">分层测试结构（300条分层测试 + 500条基线测试）</text>
+  <g font-family="'Microsoft YaHei', sans-serif" font-size="13">
+    <rect x="60" y="245" width="270" height="180" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="195" y="275" text-anchor="middle" font-weight="bold" font-size="14" fill="#1E293B">基础功能层</text>
+    <line x1="80" y1="288" x2="310" y2="288" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="80" y="310" fill="#475569">· 接口连通性测试</text>
+    <text x="80" y="335" fill="#475569">· 运费计算正确性</text>
+    <text x="80" y="360" fill="#475569">· 表单提交与校验</text>
+    <text x="80" y="385" fill="#475569">· 报告导出功能</text>
+  </g>
+  <g font-family="'Microsoft YaHei', sans-serif" font-size="13">
+    <rect x="345" y="245" width="270" height="180" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="480" y="275" text-anchor="middle" font-weight="bold" font-size="14" fill="#1E293B">场景增强层</text>
+    <line x1="365" y1="288" x2="595" y2="288" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="365" y="310" fill="#475569">· 时效优先查询</text>
+    <text x="365" y="335" fill="#475569">· 成本优先查询</text>
+    <text x="365" y="360" fill="#475569">· 缺失字段追问</text>
+    <text x="365" y="385" fill="#475569">· 多轮对话补全</text>
+  </g>
+  <g font-family="'Microsoft YaHei', sans-serif" font-size="13">
+    <rect x="630" y="245" width="270" height="180" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="765" y="275" text-anchor="middle" font-weight="bold" font-size="14" fill="#1E293B">领域知识层</text>
+    <line x1="650" y1="288" x2="880" y2="288" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="650" y="310" fill="#475569">· 港口名称映射</text>
+    <text x="650" y="335" fill="#475569">· 重量区间匹配</text>
+    <text x="650" y="360" fill="#475569">· 承运商规则验证</text>
+    <text x="650" y="385" fill="#475569">· 单位自动转换</text>
+  </g>
+  <g font-family="'Microsoft YaHei', sans-serif" font-size="13">
+    <rect x="915" y="245" width="270" height="180" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="1050" y="275" text-anchor="middle" font-weight="bold" font-size="14" fill="#1E293B">异常边界层</text>
+    <line x1="935" y1="288" x2="1165" y2="288" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="935" y="310" fill="#475569">· 无直达路线</text>
+    <text x="935" y="335" fill="#475569">· 超重/零重量</text>
+    <text x="935" y="360" fill="#475569">· 非法港口代码</text>
+    <text x="935" y="385" fill="#475569">· 空数据源</text>
+  </g>
+
+  <!-- BadCase loop + data scale -->
+  <rect x="60" y="445" width="1160" height="90" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="80" y="475" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="bold" fill="#1E293B">BadCase 闭环：发现异常输入 → 定位解析/匹配/推荐原因 → 修复代码或规则 → 回归测试验证</text>
+  <text x="80" y="505" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#64748B">NL 解析率优化历程：基线 74%（500条评测）→ CoT + Few-shot 增强 → 港口映射扩展 → 最终 92.9%</text>
+
+  <!-- Data scale bar -->
+  <rect x="60" y="555" width="1160" height="55" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+  <g font-family="'Microsoft YaHei', sans-serif" font-size="14" text-anchor="middle">
+    <text x="250" y="582" font-weight="bold" fill="#2563EB">10,277 条</text>
+    <text x="250" y="600" font-size="12" fill="#64748B">运行态报价记录</text>
+    <text x="520" y="582" font-weight="bold" fill="#2563EB">14 家</text>
+    <text x="520" y="600" font-size="12" fill="#64748B">承运商</text>
+    <text x="790" y="582" font-weight="bold" fill="#2563EB">8 个</text>
+    <text x="790" y="600" font-size="12" fill="#64748B">目的港覆盖</text>
+    <text x="1050" y="582" font-weight="bold" fill="#2563EB">6 个</text>
+    <text x="1050" y="600" font-size="12" fill="#64748B">智能体工具</text>
+  </g>
+
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image3.png" x="0" y="654" width="1280" height="66" preserveAspectRatio="none"/>
+  <text x="1230" y="694" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#64748B">13 / 19</text>
+</svg>

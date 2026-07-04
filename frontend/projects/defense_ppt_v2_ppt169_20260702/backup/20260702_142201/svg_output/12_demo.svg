@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image2.png" x="965" y="30" width="181" height="50" preserveAspectRatio="xMidYMid meet"/>
+  <text x="60" y="72" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="32" font-weight="bold" fill="#1E293B">系统演示</text>
+  <text x="220" y="73" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#64748B" letter-spacing="3">LIVE DEMO</text>
+
+  <!-- Screenshot placeholder 1: Main UI -->
+  <rect x="60" y="100" width="560" height="265" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="6,3"/>
+  <rect x="60" y="100" width="560" height="265" rx="6" fill="#F1F5F9" fill-opacity="0.5"/>
+  <text x="340" y="220" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="16" font-weight="600" fill="#94A3B8">[ 放入系统主界面截图 ]</text>
+  <text x="340" y="245" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#CBD5E1">工作台完整界面：TopBar + 查询输入 + 结果列表</text>
+  <text x="640" y="370" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">系统主界面：展示完整工作台，包含顶部状态栏(LLM连接状态、数据统计)、查询输入区(自然语言 + 结构化表单 Tab 切换)、比价结果列表(承运商、运输方式、天数、成本、评分)、推荐方案高亮卡片</text>
+
+  <!-- Screenshot placeholder 2: Agent Chat -->
+  <rect x="660" y="100" width="560" height="265" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="6,3"/>
+  <rect x="660" y="100" width="560" height="265" rx="6" fill="#F1F5F9" fill-opacity="0.5"/>
+  <text x="940" y="220" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="16" font-weight="600" fill="#94A3B8">[ 放入 AI 智能体对话截图 ]</text>
+  <text x="940" y="245" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#CBD5E1">自然语言输入 → Agent 解析 → 推荐回复</text>
+  <text x="60" y="378" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">AI Agent 对话：展示用户输入"100kg 从大连到厦门 越快越好"→ AI 意图识别(compare_freight) → 字段抽取 → 比价推荐 → LLM 生成的推荐理由。体现多轮槽位补全能力（信息不全时主动追问）。</text>
+
+  <!-- Screenshot placeholder 3: API evidence -->
+  <rect x="60" y="405" width="560" height="200" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="6,3"/>
+  <rect x="60" y="405" width="560" height="200" rx="6" fill="#F1F5F9" fill-opacity="0.5"/>
+  <text x="340" y="495" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="16" font-weight="600" fill="#94A3B8">[ 放入 API 接口调用截图 ]</text>
+  <text x="340" y="520" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#CBD5E1">/api/agentic_chat 请求/响应 JSON</text>
+
+  <!-- Key observations -->
+  <rect x="660" y="405" width="560" height="200" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="680" y="435" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="16" font-weight="bold" fill="#1E293B">演示要点</text>
+  <g font-family="'Microsoft YaHei', sans-serif" font-size="14" fill="#475569">
+    <text x="680" y="468">· LLM 状态指示灯：绿色=已连接（真实连接测试）</text>
+    <text x="680" y="498">· NL 输入 → 解析 → 推荐完整链路，≤2s 端到端</text>
+    <text x="680" y="528">· 结构化表单兜底：LLM 不可用时仍可完成比价</text>
+    <text x="680" y="558">· 一键导出 TXT + DOCX 报告，支持 Word 下载</text>
+    <text x="680" y="588">· 用户自定义 LLM 凭证：X-API-Key 请求头动态切换</text>
+  </g>
+
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image3.png" x="0" y="654" width="1280" height="66" preserveAspectRatio="none"/>
+  <text x="1230" y="694" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#64748B">12 / 19</text>
+</svg>

@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image2.png" x="965" y="30" width="181" height="50" preserveAspectRatio="xMidYMid meet"/>
+  <text x="60" y="72" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="32" font-weight="bold" fill="#1E293B">AI 智能体引擎：LLMService + ToolManager</text>
+  <text x="620" y="73" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#64748B" letter-spacing="3">AGENT ENGINE</text>
+
+  <!-- Three-layer parsing strategy -->
+  <text x="60" y="115" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="18" font-weight="bold" fill="#1E293B">三层解析策略</text>
+  <g>
+    <rect x="60" y="135" width="360" height="175" rx="6" fill="#EFF6FF" stroke="#BFDBFE" stroke-width="1"/>
+    <rect x="60" y="135" width="360" height="36" rx="6" fill="#2563EB"/>
+    <rect x="60" y="159" width="360" height="12" fill="#2563EB"/>
+    <text x="240" y="160" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">① 正则快速路径 &lt; 50ms</text>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">
+      <text x="80" y="195">· 覆盖 80% 标准输入场景</text>
+      <text x="80" y="218">· "100kg PORT08→PORT09" 直接提取</text>
+      <text x="80" y="241">· 三字段完整 → 跳过 LLM 调用</text>
+      <text x="80" y="264">· 支持 kg/公斤/吨/斤 单位转换</text>
+      <text x="80" y="287">· 中文港口名 → PORT 代码自动映射</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="440" y="135" width="380" height="175" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="440" y="135" width="380" height="36" rx="6" fill="#2563EB"/>
+    <rect x="440" y="159" width="380" height="12" fill="#2563EB"/>
+    <text x="630" y="160" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">② LLM 深度解析 ~7s</text>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">
+      <text x="460" y="195">· 处理口语化、模糊表达、歧义输入</text>
+      <text x="460" y="218">· "越快越好" → priority=time</text>
+      <text x="460" y="241">· "我有点东西要寄" → 提取 100kg</text>
+      <text x="460" y="264">· temperature=0.1 保证输出稳定</text>
+      <text x="460" y="287">· JSON 格式约束 + Markdown 兼容</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="840" y="135" width="380" height="175" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="840" y="135" width="380" height="36" rx="6" fill="#2563EB"/>
+    <rect x="840" y="159" width="380" height="12" fill="#2563EB"/>
+    <text x="1030" y="160" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="15" font-weight="bold" fill="#FFFFFF">③ 静态规则 Fallback</text>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">
+      <text x="860" y="195">· LLM 不可用/API 错误时自动降级</text>
+      <text x="860" y="218">· classify_intent() 纯正则+关键词</text>
+      <text x="860" y="241">· 系统不中断，保证基本可用</text>
+      <text x="860" y="264">· _validate_ports() 字段逐条校验</text>
+      <text x="860" y="287">· 无效港口 → resolve_port_name() 纠正</text>
+    </g>
+  </g>
+
+  <!-- Multi-turn slot filling -->
+  <text x="60" y="350" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="18" font-weight="bold" fill="#1E293B">多轮槽位补全与会话管理</text>
+  <g font-family="'Microsoft YaHei', sans-serif" font-size="14" fill="#475569">
+    <rect x="60" y="370" width="560" height="32" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="80" y="392">信息不完整 → 主动追问："还需要补充：起运港、目的港"</text>
+    <rect x="60" y="408" width="560" height="32" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="80" y="430">ConversationSession 管理上下文记忆，跨轮次保留 partial_data</text>
+    <rect x="60" y="446" width="560" height="32" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="80" y="468">代码级 _extract_followup_slots() 解析补充字段，避免 LLM 二次调用</text>
+  </g>
+
+  <!-- Agent Tools -->
+  <text x="660" y="350" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="18" font-weight="bold" fill="#1E293B">6 个 Agent 工具</text>
+  <g font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">
+    <rect x="660" y="370" width="280" height="30" rx="4" fill="#EFF6FF"/>
+    <text x="680" y="390">compare_freight — 运费比价</text>
+    <rect x="955" y="370" width="265" height="30" rx="4" fill="#EFF6FF"/>
+    <text x="975" y="390">get_ports — 港口列表</text>
+    <rect x="660" y="406" width="280" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="680" y="426">get_statistics — 数据统计</text>
+    <rect x="955" y="406" width="265" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="975" y="426">export_report — 导出报告</text>
+    <rect x="660" y="442" width="280" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="680" y="462">explain_cost — 费用说明</text>
+    <rect x="955" y="442" width="265" height="30" rx="4" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="975" y="462">compare_carriers — 承运商对比</text>
+  </g>
+
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image3.png" x="0" y="654" width="1280" height="66" preserveAspectRatio="none"/>
+  <text x="1230" y="694" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#64748B">08 / 19</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image1.jpg" x="0" y="0" width="1280" height="720" preserveAspectRatio="xMidYMid slice"/>
+  <rect x="0" y="300" width="1280" height="420" fill="#FFFFFF" fill-opacity="0.92"/>
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image2.png" x="965" y="30" width="181" height="50" preserveAspectRatio="xMidYMid meet"/>
+  <rect x="540" y="290" width="200" height="3" rx="1.5" fill="#2563EB"/>
+  <text x="640" y="360" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="56" font-weight="bold" fill="#1E293B">基于大模型的运输方案比价</text>
+  <text x="640" y="420" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="56" font-weight="bold" fill="#1E293B">与优化智能体</text>
+  <text x="640" y="465" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="600" fill="#64748B" letter-spacing="4">FREIGHT COMPARISON AND OPTIMIZATION AGENT</text>
+  <text x="640" y="565" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="18" fill="#475569">华南理工大学软件学院 · 团队 PeppaPigFamily</text>
+  <text x="640" y="600" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="15" fill="#64748B">邱卓昕 项目经理 · 江梓杰 前端开发 · 江皓然 AI 算法 · 沈飞扬 测试</text>
+  <text x="640" y="625" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="14" fill="#64748B">指导教师：郭芬、杜卿 · SCUT 2026</text>
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image3.png" x="0" y="654" width="1280" height="66" preserveAspectRatio="none"/>
+  <text x="1230" y="694" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#64748B">01 / 19</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image2.png" x="965" y="30" width="181" height="50" preserveAspectRatio="xMidYMid meet"/>
+  <text x="60" y="72" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="32" font-weight="bold" fill="#1E293B">需求分析概览</text>
+  <text x="300" y="73" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#64748B" letter-spacing="3">REQUIREMENTS OVERVIEW</text>
+
+  <!-- 2x2 Grid -->
+  <!-- FR: 功能需求 -->
+  <g>
+    <rect x="60" y="100" width="580" height="250" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="60" y="100" width="580" height="36" rx="6" fill="#2563EB"/>
+    <rect x="60" y="124" width="580" height="12" fill="#2563EB"/>
+    <text x="350" y="124" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">功能需求 (FR)</text>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">
+      <text x="80" y="160"><tspan font-weight="bold" fill="#2563EB">FR1 订单录入</tspan> — 表单 + 自然语言双入口，weight/orig/dest/max_days</text>
+      <text x="80" y="185"><tspan font-weight="bold" fill="#2563EB">FR2 方案匹配</tspan> — 港口 + 重量区间四条件 Pandas 向量化筛选</text>
+      <text x="80" y="210"><tspan font-weight="bold" fill="#2563EB">FR3 成本计算</tspan> — Cost = max(Min_Cost, Rate × Weight)，精度 2 位小数</text>
+      <text x="80" y="235"><tspan font-weight="bold" fill="#2563EB">FR4 最优推荐</tspan> — 时效过滤 + 三维加权评分 + LLM 推荐理由生成</text>
+    </g>
+  </g>
+
+  <!-- NFR -->
+  <g>
+    <rect x="660" y="100" width="560" height="250" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="660" y="100" width="560" height="36" rx="6" fill="#2563EB"/>
+    <rect x="660" y="124" width="560" height="12" fill="#2563EB"/>
+    <text x="940" y="124" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="16" font-weight="bold" fill="#FFFFFF">非功能需求 (NFR)</text>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">
+      <text x="680" y="160">· 性能：端到端响应 ≤5s，支持多人并发</text>
+      <text x="680" y="185">· 可用性：界面友好、表单校验提示清晰</text>
+      <text x="680" y="210">· 准确性：计费 100% 正确，推荐方案满足时效约束</text>
+      <text x="680" y="235">· 安全性：本地处理，不上传外部服务器</text>
+      <text x="680" y="260">· 可维护性：setup/start/run 一键启动，CSV 可替换更新</text>
+      <text x="680" y="285">· 兼容性：Windows 环境开箱即用，浏览器访问</text>
+    </g>
+  </g>
+
+  <!-- 数据需求 -->
+  <g>
+    <rect x="60" y="368" width="580" height="190" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="80" y="398" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="16" font-weight="bold" fill="#1E293B">数据需求</text>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">
+      <text x="80" y="425">· 基础数据：FreightRates.csv 1,540 条 → 扩展到 9,556 条</text>
+      <text x="80" y="450">· 覆盖范围：14 家承运商、10 起运港、8 目的港</text>
+      <text x="80" y="475">· 运输方式：AIR 空运 + GROUND 陆运</text>
+      <text x="80" y="500">· 服务级别：DTD 门到门 + DTP 门到港</text>
+      <text x="80" y="525">· 存储方案：SQLite(主) + CSV(降级) 双模式，同一抽象接口</text>
+    </g>
+  </g>
+
+  <!-- 接口需求 -->
+  <g>
+    <rect x="660" y="368" width="560" height="190" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <text x="680" y="398" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="16" font-weight="bold" fill="#1E293B">接口需求</text>
+    <g font-family="Consolas, 'Courier New', monospace" font-size="12" fill="#475569">
+      <text x="680" y="425">POST /api/compare          — 结构化比价</text>
+      <text x="680" y="448">POST /api/agentic_chat      — AI 智能对话</text>
+      <text x="680" y="471">POST /api/chat              — 普通 LLM 对话</text>
+      <text x="680" y="494">GET  /api/ports             — 港口列表查询</text>
+      <text x="680" y="517">GET  /api/statistics        — 系统数据统计</text>
+      <text x="680" y="540">POST /api/export(_docx)     — 报告导出(TXT/DOCX)</text>
+    </g>
+  </g>
+
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image3.png" x="0" y="654" width="1280" height="66" preserveAspectRatio="none"/>
+  <text x="1230" y="694" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#64748B">05 / 19</text>
+</svg>

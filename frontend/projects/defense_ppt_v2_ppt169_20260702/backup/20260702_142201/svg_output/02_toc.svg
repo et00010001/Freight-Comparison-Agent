@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image2.png" x="965" y="30" width="181" height="50" preserveAspectRatio="xMidYMid meet"/>
+  <text x="60" y="72" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="32" font-weight="bold" fill="#1E293B">汇报目录</text>
+  <text x="220" y="73" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#64748B" letter-spacing="3">CONTENTS</text>
+
+  <g>
+    <rect x="60" y="115" width="1160" height="115" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="60" y="115" width="5" height="115" rx="2" fill="#2563EB"/>
+    <text x="100" y="165" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="44" font-weight="bold" fill="#2563EB">01</text>
+    <text x="160" y="155" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="24" font-weight="bold" fill="#1E293B">WHY · 行业痛点与需求</text>
+    <text x="160" y="185" font-family="'Microsoft YaHei', sans-serif" font-size="14" fill="#64748B">选题背景、行业需求、实训目标 —— 报价分散、组合复杂、结构化门槛高、推荐缺少解释</text>
+    <text x="160" y="210" font-family="Arial, sans-serif" font-size="12" fill="#94A3B8">P03 – P05</text>
+  </g>
+  <g>
+    <rect x="60" y="245" width="1160" height="115" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="60" y="245" width="5" height="115" rx="2" fill="#2563EB"/>
+    <text x="100" y="295" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="44" font-weight="bold" fill="#2563EB">02</text>
+    <text x="160" y="285" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="24" font-weight="bold" fill="#1E293B">WHAT · 系统功能与智能体流程</text>
+    <text x="160" y="315" font-family="'Microsoft YaHei', sans-serif" font-size="14" fill="#64748B">总体方案、五层架构、核心模块设计 —— 从 NL 需求到比价、评分、解释和报告导出</text>
+    <text x="160" y="340" font-family="Arial, sans-serif" font-size="12" fill="#94A3B8">P06 – P11</text>
+  </g>
+  <g>
+    <rect x="60" y="375" width="1160" height="115" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="60" y="375" width="5" height="115" rx="2" fill="#2563EB"/>
+    <text x="100" y="425" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="44" font-weight="bold" fill="#2563EB">03</text>
+    <text x="160" y="415" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="24" font-weight="bold" fill="#1E293B">HOW · 架构、算法与关键代码</text>
+    <text x="160" y="445" font-family="'Microsoft YaHei', sans-serif" font-size="14" fill="#64748B">系统演示：功能截图、运行效果、测试数据 —— Vue + FastAPI + LLMService + SQLite</text>
+    <text x="160" y="470" font-family="Arial, sans-serif" font-size="12" fill="#94A3B8">P12 – P13</text>
+  </g>
+  <g>
+    <rect x="60" y="505" width="1160" height="115" rx="6" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="60" y="505" width="5" height="115" rx="2" fill="#2563EB"/>
+    <text x="100" y="555" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="44" font-weight="bold" fill="#2563EB">04</text>
+    <text x="160" y="545" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="24" font-weight="bold" fill="#1E293B">RESULT · 团队、创新、收获与展望</text>
+    <text x="160" y="575" font-family="'Microsoft YaHei', sans-serif" font-size="14" fill="#64748B">团队分工与工作量、难点与创新点、实训收获、不足与改进方案、致谢</text>
+    <text x="160" y="600" font-family="Arial, sans-serif" font-size="12" fill="#94A3B8">P14 – P19</text>
+  </g>
+
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image3.png" x="0" y="654" width="1280" height="66" preserveAspectRatio="none"/>
+  <text x="1230" y="694" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#64748B">02 / 19</text>
+</svg>

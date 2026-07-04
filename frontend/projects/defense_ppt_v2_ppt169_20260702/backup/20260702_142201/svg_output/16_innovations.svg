@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <rect width="1280" height="720" fill="#FFFFFF"/>
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image2.png" x="965" y="30" width="181" height="50" preserveAspectRatio="xMidYMid meet"/>
+  <text x="60" y="72" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="32" font-weight="bold" fill="#1E293B">项目创新点</text>
+  <text x="250" y="73" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#64748B" letter-spacing="3">INNOVATIONS</text>
+
+  <!-- 3 innovation columns -->
+  <g>
+    <rect x="60" y="105" width="370" height="500" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="60" y="105" width="370" height="50" rx="8" fill="#2563EB"/>
+    <rect x="60" y="143" width="370" height="12" fill="#2563EB"/>
+    <text x="245" y="137" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF">架构创新</text>
+    <text x="245" y="175" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#2563EB">LLM + 规则引擎混合智能体</text>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">
+      <text x="85" y="210">· AI负责理解与表达</text>
+      <text x="85" y="240">· 规则引擎保证计算100%准确</text>
+      <text x="85" y="275">· 三层解析策略：</text>
+      <text x="100" y="300">正则(80%, &lt;50ms)</text>
+      <text x="100" y="325">→ LLM(口语化/模糊)</text>
+      <text x="100" y="350">→ 静态规则(fallback)</text>
+      <text x="85" y="385">· 6 工具 Agent 框架可扩展</text>
+      <text x="100" y="410">新工具只需注册 ToolDefinition</text>
+      <text x="85" y="445">· 多轮槽位补全 + Session 管理</text>
+      <text x="100" y="470">信息不全时主动追问而非报错</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="455" y="105" width="370" height="500" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="455" y="105" width="370" height="50" rx="8" fill="#2563EB"/>
+    <rect x="455" y="143" width="370" height="12" fill="#2563EB"/>
+    <text x="640" y="137" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF">算法创新</text>
+    <text x="640" y="175" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#2563EB">转运路由 + 多维评分</text>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">
+      <text x="480" y="210">· BFS 图搜索应用于物流转运</text>
+      <text x="480" y="240">· 多跳路径自动发现与计费累计</text>
+      <text x="480" y="275">· 三维加权评分模型：</text>
+      <text x="500" y="300">cost_priority (50/30/20)</text>
+      <text x="500" y="325">time_priority (30/50/20)</text>
+      <text x="500" y="350">balanced (40/30/30)</text>
+      <text x="480" y="385">· 次优 fallback 推荐机制</text>
+      <text x="500" y="410">避免"无结果"的糟糕体验</text>
+      <text x="480" y="445">· Pandas 向量化筛选</text>
+      <text x="500" y="470">万级数据亚秒级响应</text>
+    </g>
+  </g>
+
+  <g>
+    <rect x="850" y="105" width="370" height="500" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+    <rect x="850" y="105" width="370" height="50" rx="8" fill="#2563EB"/>
+    <rect x="850" y="143" width="370" height="12" fill="#2563EB"/>
+    <text x="1035" y="137" text-anchor="middle" font-family="SimHei, 'Microsoft YaHei', sans-serif" font-size="19" font-weight="bold" fill="#FFFFFF">工程创新</text>
+    <text x="1035" y="175" text-anchor="middle" font-family="'Microsoft YaHei', sans-serif" font-size="14" font-weight="600" fill="#2563EB">双数据源 + 一键启动</text>
+    <g font-family="'Microsoft YaHei', sans-serif" font-size="13" fill="#475569">
+      <text x="875" y="210">· SQLite + CSV 双模式</text>
+      <text x="875" y="240">· 同一 BaseDataStore 抽象接口</text>
+      <text x="875" y="275">· setup.bat → run.py 一键启动</text>
+      <text x="875" y="305">· 前端静态构建 + Uvicorn 服务</text>
+      <text x="875" y="340">· 用户可上传 CSV/Excel</text>
+      <text x="875" y="365">动态更新运价数据</text>
+      <text x="875" y="400">· 自定义 LLM 凭证支持</text>
+      <text x="875" y="425">X-API-Key 请求头动态切换</text>
+      <text x="875" y="460">· 完整软件文档体系</text>
+      <text x="875" y="485">需求→评测→优化→交付闭环</text>
+    </g>
+  </g>
+
+  <image href="../images/运输方案比价与优化智能体答辩ppt__image3.png" x="0" y="654" width="1280" height="66" preserveAspectRatio="none"/>
+  <text x="1230" y="694" text-anchor="end" font-family="Arial, sans-serif" font-size="13" fill="#64748B">16 / 19</text>
+</svg>
